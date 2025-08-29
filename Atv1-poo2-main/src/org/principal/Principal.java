@@ -23,7 +23,7 @@ public class Principal {
         mod1.setAnoModelo(new Date());
         mod1.setQntModelo(45);
 
-        Veiculo vei1 = new Veiculo(0, StatusEnum.ALUGADO, 0, "ABC 134", "AAADAHSUYBAUBD", "1234556544", "BRACO", mod1);
+        Veiculo vei1 = new Veiculo(0, StatusEnum.ALUGADO, 0, "ABC 1342", "AAADAHSUYBAUBD", "1234556544", "BRACO", mod1);
 
         Marca marc1 = new Marca();
         System.out.println(marc1.toString());
