@@ -13,17 +13,17 @@ public class Principal {
     public static void main(String[] args) {
 
 
-        Modelo mod1 = new Modelo(1, "LTZ", new Date(), 10);
-        Modelo mod2 = new Modelo(2, "Focus", new Date(), 5);
+        Modelo mod1 = new Modelo(1, "VIRTUS", new Date(), 10);
+        Modelo mod2 = new Modelo(2, "OPALA", new Date(), 5);
         List<Modelo> modelo = new ArrayList<>();
         modelo.add(mod1);
         modelo.add(mod2);
         mod1.setId(3);
-        mod1.setNome("Onix");
+        mod1.setNome("GOL");
         mod1.setAnoModelo(new Date());
         mod1.setQntModelo(45);
 
-        Veiculo vei1 = new Veiculo(0, StatusEnum.ALUGADO, 0, "ABC 123", "AAADAHSUYBAUBD", "123455664", "AZUL", mod1);
+        Veiculo vei1 = new Veiculo(0, StatusEnum.ALUGADO, 0, "ABC 134", "AAADAHSUYBAUBD", "1234556544", "BRACO", mod1);
 
         Marca marc1 = new Marca();
         System.out.println(marc1.toString());

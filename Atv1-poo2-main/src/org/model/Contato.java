@@ -8,9 +8,9 @@ public class Contato {
 
     public Contato(){
         this.id = 0;
-        this.email = "lopes@gmai.com";
-        this.telefone = "3553-0119";
-        this.celular = "62 9696-8452";
+        this.email = "gilmarneto@gmail.com";
+        this.telefone = "3553-2714";
+        this.celular = "62 97070-9090";
 
     }
     public Contato(long id, String email, String telefone, String celular) {
